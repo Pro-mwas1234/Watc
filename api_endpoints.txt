@@ -1,0 +1,15 @@
+# API Endpoints Found
+
+- https://fueldash.net/watchify/userdata/username.php?user_id=
+- https://fueldash.net/watchify/auth/signup.php
+- https://api.themoviedb.org/3/trending/tv/week?api_key=
+- https://fueldash.net/watchify/userdata/subscription_data.php?user_id=
+- https://api.themoviedb.org/3/trending/movie/week?api_key=
+- https://fueldash.net/watchify/auth/login.php
+- https://fueldash.net/watchify/userdata/subscribe.php
+- https://fueldash.net/watchify/userdata/mylist.php?action=
+- https://fueldash.net/watchify/userdata/plans.php
+- https://fueldash.net/watchify/userdata/mylist.php?action=check&user_id=
+- https://fueldash.net/checkouter/api/setup.php
+- https://fueldash.net/watchify/auth/forgot-password.php
+- https://fueldash.net/watchify/userdata/cancel_subscription.php
